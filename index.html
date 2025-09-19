@@ -1,0 +1,932 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гидропневмо-групп шоп - Интернет магазин гидравлических компонентов</title>
+    <meta name="description" content="Официальный интернет-магазин Гидропневмо-групп шоп. Гидромоторы, гидронасосы, гидрораспределители, клапаны. Оригинальные запчасти с гарантией. Доставка по России.">
+    <meta name="keywords" content="купить гидромотор, гидронасос цена, гидрораспределитель купить, гидравлический клапан, запчасти для гидравлики, гидравлические компоненты, магазин гидравлики, Гидропневмо-групп шоп">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #000;
+            background: #fff;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #1a2a6c);
+            color: #fff;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        .logo-text span {
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .contact-info {
+            text-align: right;
+        }
+        
+        .phone {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .slogan {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav {
+            background: linear-gradient(135deg, #1a2a6c, #2a3a7c, #1a2a6c);
+            padding: 15px 0;
+            border-top: 3px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(135deg, #1a2a6c, #2a3a7c, #1a2a6c), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            position: relative;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            backdrop-filter: blur(5px);
+        }
+        
+        .nav-link:hover {
+            background: linear-gradient(90deg, rgba(255,65,108,0.3), rgba(255,75,43,0.3));
+            color: #fff;
+        }
+        
+        .nav-link:hover:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            border-radius: 2px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 42, 108, 0.9), rgba(26, 42, 108, 0.9)), url('https://placehold.co/1200x400/1a2a6c/ffffff?text=Гидравлические+компоненты') no-repeat center center/cover;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            background: linear-gradient(90deg, #ffffff, #ffeb3b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #fff;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 18px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255,65,108,0.4);
+            border: 2px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(90deg, #ff416c, #ff4b2b), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .cta-button:hover {
+            background: linear-gradient(90deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            color: #ff416c;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,65,108,0.6);
+            border: 2px solid;
+            border-image: linear-gradient(90deg, #ff416c, #ff4b2b) 1;
+        }
+        
+        /* Products Section */
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin: 60px 0 40px;
+            color: #000;
+            position: relative;
+            background: linear-gradient(90deg, #1a2a6c, #b21f1f, #fdbb2d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .product-card {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+            border: 1px solid transparent;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(145deg, #ffffff, #f0f0f0), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255,65,108,0.2);
+            border: 1px solid;
+            border-image: linear-gradient(90deg, #ff416c, #ff4b2b) 1;
+        }
+        
+        .product-image {
+            height: 200px;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(135deg, #1a2a6c, #b21f1f), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #000;
+            background: linear-gradient(90deg, #1a2a6c, #b21f1f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .product-description {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        
+        .product-price {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 15px 0;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .product-specs {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .product-specs li {
+            margin-bottom: 5px;
+            list-style: none;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .product-specs li:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            border-radius: 50%;
+        }
+        
+        .buy-button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #1a2a6c, #b21f1f);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(90deg, #1a2a6c, #b21f1f), linear-gradient(90deg, #ff416c, #ff4b2b);
+            border: 2px solid transparent;
+            border-image: linear-gradient(90deg, #ff416c, #ff4b2b) 1;
+        }
+        
+        .buy-button:hover {
+            background: linear-gradient(90deg, #b21f1f, #1a2a6c);
+            box-shadow: 0 4px 15px rgba(26, 42, 108, 0.4);
+            transform: translateY(-2px);
+        }
+        
+        /* Features Section */
+        .features {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            padding: 80px 0;
+            border-top: 1px solid transparent;
+            border-bottom: 1px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(135deg, #f5f7fa, #c3cfe2), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 30px;
+            border-radius: 15px;
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(145deg, #ffffff, #f8f9fa), linear-gradient(90deg, rgba(255,65,108,0.3), rgba(255,75,43,0.3));
+        }
+        
+        .feature-item:hover {
+            background: linear-gradient(145deg, #fff5f5, #fff0f0);
+            transform: translateY(-5px);
+            border: 1px solid;
+            border-image: linear-gradient(90deg, #ff416c, #ff4b2b) 1;
+            box-shadow: 0 10px 20px rgba(255,65,108,0.1);
+        }
+        
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .feature-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #1a2a6c, #b21f1f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .feature-description {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #1a2a6c);
+            color: #fff;
+            padding: 80px 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .contact-info h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #ffeb3b, #ff416c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .contact-item {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .contact-icon {
+            background: linear-gradient(90deg, #ffeb3b, #ff416c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 24px;
+            margin-right: 15px;
+            min-width: 24px;
+        }
+        
+        .contact-text h4 {
+            margin-bottom: 5px;
+            font-size: 18px;
+            background: linear-gradient(90deg, #ffffff, #ffeb3b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .contact-text p, .contact-text a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s ease;
+            background: linear-gradient(90deg, #ffffff, #e0e0e0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .contact-text a:hover {
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1a2a6c, #2a3a7c, #1a2a6c);
+            color: #fff;
+            padding: 40px 0 30px;
+            border-top: 3px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(135deg, #1a2a6c, #2a3a7c, #1a2a6c), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .footer-logo p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+        
+        .footer-contacts {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .footer-contacts h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            background: linear-gradient(90deg, #ffeb3b, #ff416c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .footer-contacts h3:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            border-radius: 2px;
+        }
+        
+        .footer-contact-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-contact-icon {
+            background: linear-gradient(90deg, #ffeb3b, #ff416c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-right: 10px;
+            font-size: 18px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 14px;
+            background: linear-gradient(90deg, #ffffff, #e0e0e0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0.7;
+        }
+        
+        /* Online Consultant Button */
+        .consultant-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            color: #fff;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 15px rgba(255,65,108,0.4);
+            cursor: pointer;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            border: none;
+            outline: none;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(90deg, #ff416c, #ff4b2b), linear-gradient(90deg, #ff416c, #ff4b2b);
+        }
+        
+        .consultant-btn:hover {
+            transform: scale(1.1) rotate(15deg);
+            box-shadow: 0 6px 20px rgba(255,65,108,0.6);
+        }
+        
+        .consultant-tooltip {
+            position: absolute;
+            bottom: 75px;
+            right: 0;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f);
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 14px;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            border: 1px solid;
+            border-image: linear-gradient(90deg, #ff416c, #ff4b2b) 1;
+        }
+        
+        .consultant-btn:hover .consultant-tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-info {
+                margin-top: 15px;
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .nav-menu {
+                gap: 10px;
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .consultant-btn {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-text">Гидропневмо-групп <span>шоп</span></div>
+                </div>
+                <div class="contact-info">
+                    <div class="phone">8 (800) 600-16-58</div>
+                    <div class="slogan">Интернет-магазин гидравлических компонентов</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Главная</a>
+                <a href="#" class="nav-link">Гидромоторы</a>
+                <a href="#" class="nav-link">Гидронасосы</a>
+                <a href="#" class="nav-link">Гидрораспределители</a>
+                <a href="#" class="nav-link">Гидравлические клапаны</a>
+                <a href="#" class="nav-link">Контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Гидравлические компоненты высшего качества</h1>
+            <p>Официальный поставщик гидравлического оборудования. Только оригинальные запчасти с гарантией.</p>
+            <a href="#products" class="cta-button">Посмотреть каталог</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="container">
+            <h2 class="section-title">Популярные товары</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">Гидромотор MCR-02</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Гидромотор MCR-02</h3>
+                        <p class="product-description">Радиально-поршневой гидромотор с высоким крутящим моментом</p>
+                        <ul class="product-specs">
+                            <li>Давление: 350 бар</li>
+                            <li>Объем: 100 см³</li>
+                            <li>Мощность: 22 кВт</li>
+                        </ul>
+                        <div class="product-price">45 800 ₽</div>
+                        <button class="buy-button">Купить</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">Гидронасос НШ-10</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Гидронасос НШ-10</h3>
+                        <p class="product-description">Шестеренный насос с высокой производительностью</p>
+                        <ul class="product-specs">
+                            <li>Производительность: 10 л/мин</li>
+                            <li>Давление: 210 бар</li>
+                            <li>Привод: электрический</li>
+                        </ul>
+                        <div class="product-price">28 500 ₽</div>
+                        <button class="buy-button">Купить</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">Гидрораспределитель Р-40</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Гидрораспределитель Р-40</h3>
+                        <p class="product-description">4-х линейный распределитель с ручным управлением</p>
+                        <ul class="product-specs">
+                            <li>Поток: 40 л/мин</li>
+                            <li>Давление: 320 бар</li>
+                            <li>Управление: ручное/гидравлическое</li>
+                        </ul>
+                        <div class="product-price">32 600 ₽</div>
+                        <button class="buy-button">Купить</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">Клапан КП-20</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Клапан предохранительный КП-20</h3>
+                        <p class="product-description">Предохранительный клапан для защиты системы от перегрузок</p>
+                        <ul class="product-specs">
+                            <li>Давление настройки: 200 бар</li>
+                            <li>Пропускная способность: 20 л/мин</li>
+                            <li>Тип: прямого действия</li>
+                        </ul>
+                        <div class="product-price">8 900 ₽</div>
+                        <button class="buy-button">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Быстрая доставка</h3>
+                    <p class="feature-description">Доставка по всей России в кратчайшие сроки. Самовывоз со склада в Домодедово.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔧</div>
+                    <h3 class="feature-title">Гарантия качества</h3>
+                    <p class="feature-description">Все товары сертифицированы, с гарантией от производителя. Техническая поддержка специалистов.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3 class="feature-title">Гибкие условия</h3>
+                    <p class="feature-description">Различные способы оплаты. Скидки для постоянных клиентов и оптовых покупателей.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Контактная информация</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Адрес и контакты</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h4>Адрес</h4>
+                            <p>г. Домодедово, Объездное шоссе, владение 1, строение 5</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">
+                            <h4>Основной телефон</h4>
+                            <a href="tel:88006001658">8 (800) 600-16-58</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🛒</div>
+                        <div class="contact-text">
+                            <h4>Телефон магазина гидравлики</h4>
+                            <a href="tel:+79057917159">+7 (905) 791-71-59</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🔧</div>
+                        <div class="contact-text">
+                            <h4>Телефон цеха РВД и гидравлики</h4>
+                            <a href="tel:+74957954577">+7 (495) 795-45-77</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:info@hp-g.ru">info@hp-g.ru</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div class="contact-text">
+                            <h4>Сайт</h4>
+                            <a href="  https://hp-g.ru  " target="_blank">hp-g.ru</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Режим работы</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-text">
+                            <h4>Понедельник - Пятница</h4>
+                            <p>с 9:00 до 18:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-text">
+                            <h4>Суббота</h4>
+                            <p>с 9:00 до 16:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-text">
+                            <h4>Воскресенье</h4>
+                            <p>выходной</p>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 30px; background: linear-gradient(90deg, #ffeb3b, #ff416c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Онлайн помощник</h3>
+                    <p>Нажмите на красную кнопку в правом нижнем углу экрана, чтобы связаться с нашим онлайн-помощником. Мы ответим на все ваши вопросы о товарах, ценах и доставке.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-text" style="font-size: 28px; margin-bottom: 20px; background: linear-gradient(90deg, #ffffff, #ffeb3b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Гидропневмо-групп <span>шоп</span></div>
+                    <p>Официальный интернет-магазин по продаже гидравлических компонентов. Гидромоторы, гидронасосы, гидрораспределители, клапаны и другое гидравлическое оборудование.</p>
+                </div>
+                <div class="footer-contacts">
+                    <h3>Контактная информация</h3>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">📍</div>
+                        <div>г. Домодедово, Объездное шоссе, владение 1, строение 5</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">📞</div>
+                        <div>8 (800) 600-16-58</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">📱</div>
+                        <div>+7 (905) 791-71-59 (магазин гидравлики)</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">🔧</div>
+                        <div>+7 (495) 795-45-77 (цех РВД и гидравлики)</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">✉️</div>
+                        <div>info@hp-g.ru</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">🌐</div>
+                        <div><a href="https://hp-g.ru  " style="background: linear-gradient(90deg, #ffffff, #e0e0e0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-decoration: underline;">hp-g.ru</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Гидропневмо-групп шоп. Все права защищены.</p>
+                <p>Интернет-магазин по продаже гидравлических компонентов. Не является сайтом по ремонту гидравлического оборудования.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Online Consultant Button -->
+    <button class="consultant-btn" onclick="openConsultant()">
+        💬
+        <span class="consultant-tooltip">Онлайн помощник</span>
+    </button>
+
+    <script>
+        // Простой скрипт для кнопок "Купить"
+        document.addEventListener('DOMContentLoaded', function() {
+            const buyButtons = document.querySelectorAll('.buy-button');
+            
+            buyButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    alert('Товар добавлен в корзину! Для оформления заказа позвоните нам по телефону +7 (905) 791-71-59 или воспользуйтесь онлайн-помощником в правом нижнем углу экрана.');
+                });
+            });
+            
+            // Простая анимация при прокрутке
+            const productCards = document.querySelectorAll('.product-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = "1";
+                        entry.target.style.transform = "translateY(0)";
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            productCards.forEach(card => {
+                card.style.opacity = "0";
+                card.style.transform = "translateY(30px)";
+                card.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+                observer.observe(card);
+            });
+        });
+        
+        // Функция для онлайн-помощника
+        function openConsultant() {
+            const message = "Здравствуйте! Я онлайн-помощник Гидропневмо-групп шоп.\n\nКак я могу вам помочь?\n\nВы можете задать вопрос о:\n- Наличии товара\n- Цене и скидках\n- Доставке\n- Технических характеристиках\n\nТакже вы можете позвонить нам:\n- Магазин гидравлики: +7 (905) 791-71-59\n- Цех РВД: +7 (495) 795-45-77\n- Общий: 8 (800) 600-16-58";
+            
+            if (confirm(message + "\n\nХотите отправить сообщение нашему менеджеру?")) {
+                const question = prompt("Введите ваш вопрос:");
+                if (question) {
+                    alert("Спасибо за ваш вопрос! Наш менеджер свяжется с вами в ближайшее время по указанному вами телефону или email.");
+                }
+            }
+        }
+    </script>
+</body>
+</html>
+```
